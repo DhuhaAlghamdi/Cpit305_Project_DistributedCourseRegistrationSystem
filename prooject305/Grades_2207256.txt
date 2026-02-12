@@ -1,0 +1,6 @@
+Student Name: Duha
+Student ID: 2207256
+
+=== Grades ===
+
+GPA: 0.00

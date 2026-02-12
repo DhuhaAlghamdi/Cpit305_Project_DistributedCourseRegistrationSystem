@@ -1,0 +1,17 @@
+              King Abdulaziz University
+          Faculty of Computing & IT (FCIT)
+               Weekly Schedule Report
+====================================================
+Student Name: Duha
+Student ID  : 2207256
+====================================================
+
+Course: CPIT305 - Advanced Programming
+Day       : Sunday
+Time      : 08:00 - 10:00
+Room      : Room 200
+Instructor: TBD
+----------------------------------------------------
+
+Total Courses: 1
+====================================================
